@@ -30,12 +30,74 @@ public class MathApp {
         highestSalary = Math.max(bobSalary, garySalary);
         // then use System.out.println() to display results
         // ex: System.out.println("The answer is " + answer);
-        System.out.print("The highest Salary is: " + highestSalary);
+        System.out.println("The highest Salary is: " + highestSalary);
 
         // Question 2:
         // declare variables here
+        int carPrice = 70000;
+        int truckPrice = 100000;
+        int smallestPrice;
+
+        // then code solution
+        smallestPrice = Math.min(carPrice, truckPrice);
+
+        // then use System.out.println() to display results
+        System.out.println("The smallest price is " + smallestPrice);
+
+        // Question 3:
+        // declare variables here
+        double radius = 1.75;
+        double circleArea;
+
+        // then code solution
+        circleArea = Math.PI * Math.pow(radius, 2);
+
+        // then use System.out.println() to display results // Question 2:
+        System.out.println("The area of the circle is: " + circleArea);
+
+        //Question 3:
+        // declare variables here
+        // then code solution
+        // then use System.out.println() to display results // Question 2:
+
+
+
+
+
+
+
+        // declare variables here
+        // then code solution
+        // then use System.out.println() to display results // Question 2:
+        // declare variables here
+        // then code solution
+        // then use System.out.println() to display results // Question 2:
+        // declare variables here
+        // then code solution
+        // then use System.out.println() to display results // Question 2:
+        // declare variables here
+        // then code solution
+        // then use System.out.println() to display results // Question 2:
+        // declare variables here
+        // then code solution
+        // then use System.out.println() to display results // Question 2:
+        // declare variables here
+        // then code solution
+        // then use System.out.println() to display results // Question 2:
+        // declare variables here
+        // then code solution
+        // then use System.out.println() to display results // Question 2:
+        // declare variables here
+        // then code solution
+        // then use System.out.println() to display results // Question 2:
+        // declare variables here
+        // then code solution
+        // then use System.out.println() to display results // Question 2:
+        // declare variables here
+        // then code solution
+        // then use System.out.println() to display results // Question 2:
+        // declare variables here
         // then code solution
         // then use System.out.println() to display results
-        // ex: System.out.println("The answer is " + answer);
     }
 }
