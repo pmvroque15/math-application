@@ -75,9 +75,16 @@ public class MathApp {
         // then use System.out.println() to display results
         System.out.println("The distance of between (" + x1 + "," + x2 + ") and (" + y1 + y2 + ") is " + squareRootOfTwoPoints);
 
+        //Question 6: Find and display the absolute (positive) value of a variable after it is set to -3.8
         // declare variables here
+        double givenNumber = -3.8;
+        double absoluteNumber;
         // then code solution
-        // then use System.out.println() to display results // Question 2:
+        absoluteNumber = Math.abs(givenNumber);
+        // then use System.out.println() to display results
+        System.out.println("The absolute number of " + givenNumber + " is: " + absoluteNumber);
+
+
         // declare variables here
         // then code solution
         // then use System.out.println() to display results // Question 2:
