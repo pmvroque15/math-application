@@ -52,14 +52,19 @@ public class MathApp {
         // then code solution
         circleArea = Math.PI * Math.pow(radius, 2);
 
-        // then use System.out.println() to display results // Question 2:
+        // then use System.out.println() to display results
         System.out.println("The area of the circle is: " + circleArea);
 
-        //Question 3:
+        //Question 4:
         // declare variables here
-        // then code solution
-        // then use System.out.println() to display results // Question 2:
+        double number = 25;
+        double squareRoot;
 
+        // then code solution
+        squareRoot = Math.sqrt(25);
+
+        // then use System.out.println() to display results
+        System.out.println(squareRoot);
 
 
 
