@@ -25,55 +25,56 @@ public class MathApp {
         int bobSalary = 45000;
         int garySalary = 50000;
         int highestSalary;
-
         // then code solution
         highestSalary = Math.max(bobSalary, garySalary);
         // then use System.out.println() to display results
         // ex: System.out.println("The answer is " + answer);
         System.out.println("The highest Salary is: " + highestSalary);
 
+
         // Question 2:
         // declare variables here
         int carPrice = 70000;
         int truckPrice = 100000;
         int smallestPrice;
-
         // then code solution
         smallestPrice = Math.min(carPrice, truckPrice);
-
         // then use System.out.println() to display results
         System.out.println("The smallest price is " + smallestPrice);
+
 
         // Question 3:
         // declare variables here
         double radius = 1.75;
         double circleArea;
-
         // then code solution
         circleArea = Math.PI * Math.pow(radius, 2);
-
         // then use System.out.println() to display results
         System.out.println("The area of the circle is: " + circleArea);
+
 
         //Question 4:
         // declare variables here
         double number = 25;
         double squareRoot;
-
         // then code solution
         squareRoot = Math.sqrt(25);
-
         // then use System.out.println() to display results
         System.out.println(squareRoot);
 
 
-
-
-
-
+        //Question 5:
         // declare variables here
-        // then code solution
-        // then use System.out.println() to display results // Question 2:
+        double x1 = 5, x2 = 10;
+        double y1 = 85, y2= 50;
+        // then code solution: sqrt of (x2 - x1)^2 + (y2-y1)^2
+        double differenceOfX =  Math.pow((x2 - x1), 2);
+        double differenceOfY =  Math.pow((y2 - y1), 2);
+        double sumOfTwoPoints = differenceOfX + differenceOfY;
+        double squareRootOfTwoPoints = Math.sqrt(sumOfTwoPoints);
+        // then use System.out.println() to display results
+        System.out.println("The distance of between (" + x1 + "," + x2 + ") and (" + y1 + y2 + ") is " + squareRootOfTwoPoints);
+
         // declare variables here
         // then code solution
         // then use System.out.println() to display results // Question 2:
